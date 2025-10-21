@@ -1,0 +1,53 @@
+/*****************************************************
+General Styles
+*****************************************************/
+* {
+ box-sizing: border-box;
+}
+
+
+/*****************************************************
+Body
+*****************************************************/
+
+body {
+ background-color: hsl(212, 45%, 89%);
+}
+
+.container {
+ background-color: hsl(0, 0%, 100%);
+ width: 350px;
+ height: 500px;
+ margin: 150px auto;
+ border-radius: 10px;
+ overflow: hidden;
+ font-family: "Outfit", sans-serif, Arial;
+
+}
+
+.container img {
+ display: flex;
+ width: 90%;
+ margin: 15px auto;
+ border-radius: 5px;
+}
+
+.container h1 {
+ text-align: center;
+ color: hsl(218, 44%, 22%);
+ font-weight: 700;
+ font-size: 20px;
+ margin-bottom: 15 px;
+ width: 90%;
+ margin: 15px auto;
+}
+
+.container p {
+ color: hsl(216, 15%, 48%);
+ font-size: 15px;
+ font-weight: 400;
+ text-align: center;
+ width: 80%;
+ margin: 0 auto;
+ line-height: 20px;
+}
